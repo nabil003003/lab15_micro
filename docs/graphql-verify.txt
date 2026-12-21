@@ -1,0 +1,80 @@
+=== saveCompte (COURANT) ===
+{
+  "data": {
+    "saveCompte": {
+      "id": "1",
+      "solde": 1500.0,
+      "dateCreation": "2026-12-21",
+      "type": "COURANT"
+    }
+  }
+}
+
+=== saveCompte (EPARGNE) ===
+{
+  "data": {
+    "saveCompte": {
+      "id": "2",
+      "solde": 4200.0,
+      "dateCreation": "2026-12-21",
+      "type": "EPARGNE"
+    }
+  }
+}
+
+=== addTransaction (DEPOT) ===
+{
+  "data": {
+    "addTransaction": {
+      "id": "1",
+      "montant": 500.0,
+      "date": "2026-12-21",
+      "type": "DEPOT",
+      "compte": {
+        "id": "1",
+        "solde": 1500.0
+      }
+    }
+  }
+}
+
+=== addTransaction (RETRAIT) ===
+{
+  "data": {
+    "addTransaction": {
+      "id": "2",
+      "montant": 200.0,
+      "date": "2026-12-21",
+      "type": "RETRAIT",
+      "compte": {
+        "id": "1",
+        "solde": 1500.0
+      }
+    }
+  }
+}
+
+=== transactionStats & compteTransactions ===
+{
+  "data": {
+    "transactionStats": {
+      "count": 2,
+      "sumDepots": 500.0,
+      "sumRetraits": 200.0
+    },
+    "compteTransactions": [
+      {
+        "id": "1",
+        "montant": 500.0,
+        "type": "DEPOT",
+        "date": "2026-12-21"
+      },
+      {
+        "id": "2",
+        "montant": 200.0,
+        "type": "RETRAIT",
+        "date": "2026-12-21"
+      }
+    ]
+  }
+}
